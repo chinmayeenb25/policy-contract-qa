@@ -1,0 +1,63 @@
+
+[
+  {
+    "question": "In which year was Assam Kaziranga University founded?",
+    "answerable": true
+  },
+  {
+    "question": "How long is the probation period for employees?",
+    "answerable": true
+  },
+  {
+    "question": "Which department should employees approach regarding concerns about work conditions or compensation?",
+    "answerable": true
+  },
+  {
+    "question": "Whom should employees contact about workplace discrimination?",
+    "answerable": true
+  },
+  {
+    "question": "Who must an employee notify in case of an unscheduled absence due to a medical or personal emergency?",
+    "answerable": true
+  },
+  {
+    "question": "What types of information are considered confidential under the non-disclosure policy?",
+    "answerable": true
+  },
+  {
+    "question": "What is the maximum number of casual leave days employees can avail in a calendar year?",
+    "answerable": true
+  },
+  {
+    "question": "What is the maximum number of sick leave days employees can avail in a leave year?",
+    "answerable": true
+  },
+  {
+    "question": "How many days of earned leave are employees eligible for after completing twelve months of continuous service?",
+    "answerable": true
+  },
+  {
+    "question": "Who approves leave applications for periods exceeding three days?",
+    "answerable": true
+  },
+  {
+    "question": "What is the CEO's annual salary?",
+    "answerable": false
+  },
+  {
+    "question": "What is the university's stock ticker symbol?",
+    "answerable": false
+  },
+  {
+    "question": "How many vacation days does an employee working in Japan receive?",
+    "answerable": false
+  },
+  {
+    "question": "What permissions does the MIT License grant for software reuse?",
+    "answerable": false
+  },
+  {
+    "question": "What is the university's employee health insurance provider?",
+    "answerable": false
+  }
+]

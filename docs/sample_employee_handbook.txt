@@ -1,0 +1,17 @@
+SAMPLE EMPLOYEE HANDBOOK (demonstration document)
+This is an illustrative sample policy written for this project, not a real employer's policy.
+
+1. Paid leave
+Eligible full-time employees receive 15 days of paid time off per calendar year. New hires accrue paid time off on a prorated basis beginning on their first day of employment. Leave requests should be submitted to the employee's manager at least five working days in advance when practical.
+
+2. Workplace concerns
+Employees may raise workplace concerns with their manager or the Human Resources team. Reports will be reviewed fairly and shared only with people who need the information to respond.
+
+3. Confidential information
+Employees must protect confidential company and customer information. Confidential information must only be accessed for an authorized business purpose and must not be shared with unauthorized people.
+
+4. Remote work
+Remote work arrangements require prior approval from the employee's manager. Approved remote employees must follow the same security and confidentiality requirements that apply at the office.
+
+5. Security incidents
+Employees must promptly report suspected loss of company devices, unauthorized access, or accidental disclosure of information to the IT/security team.

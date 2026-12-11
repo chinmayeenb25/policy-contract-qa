@@ -1,0 +1,14 @@
+SAMPLE PUBLIC-FACING PRIVACY NOTICE (demonstration document)
+This illustrative notice is not the privacy policy of a real organization.
+
+Personal information
+The organization may collect information that a person provides directly, such as a name, email address, and support request details.
+
+Use of information
+Personal information is used to provide requested services, respond to enquiries, maintain security, and improve the service.
+
+Sharing
+Personal information is not sold. It may be shared with service providers who process information on the organization's behalf, subject to appropriate confidentiality obligations.
+
+Retention and contact
+Information is retained only for as long as needed for the purposes described in this notice or as required by applicable law. Privacy questions may be sent to the organization's privacy contact.
